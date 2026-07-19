@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="65d04b7dc3f1aa105402371d05013193" label="Player" max_length="40" name="x_1303977_baseball_player" type="collection">
+        <element label="Last Name" max_length="40" name="last_name" type="string"/>
+        <element label="First Name" max_length="40" name="first_name" type="string"/>
+        <element label="Team" max_length="32" name="team" reference="x_1303977_baseball_team" type="reference"/>
+        <element display="true" label="Name" max_length="40" name="name" type="string"/>
+        <index name="index">
+            <element name="team"/>
+        </index>
+    </element>
+</database>

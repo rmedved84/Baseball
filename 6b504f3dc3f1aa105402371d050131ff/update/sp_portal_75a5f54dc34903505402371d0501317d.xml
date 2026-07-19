@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_portal">
+    <sp_portal action="INSERT_OR_UPDATE">
+        <alternate_portal/>
+        <communication_channels/>
+        <css_variables/>
+        <dark_theme/>
+        <default>false</default>
+        <enable_ais>false</enable_ais>
+        <enable_certificate_based_authentication>false</enable_certificate_based_authentication>
+        <enable_favorites>false</enable_favorites>
+        <hide_portal_name>false</hide_portal_name>
+        <homepage display_value="scoreboard">9355714dc34903505402371d0501311d</homepage>
+        <icon/>
+        <inactive>false</inactive>
+        <kb_knowledge_base/>
+        <kb_knowledge_page/>
+        <login_page/>
+        <logo/>
+        <notfound_page/>
+        <quick_start_config/>
+        <rtl_enabled>false</rtl_enabled>
+        <sc_catalog/>
+        <sc_catalog_page/>
+        <sc_category_page/>
+        <search_application/>
+        <search_results_configuration/>
+        <sp_chat_queue/>
+        <sp_rectangle_menu/>
+        <sys_class_name>sp_portal</sys_class_name>
+        <sys_created_by>rmedved84@gmail.com</sys_created_by>
+        <sys_created_on>2026-05-22 17:23:19</sys_created_on>
+        <sys_id>75a5f54dc34903505402371d0501317d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Scoreboard</sys_name>
+        <sys_package display_value="Baseball" source="x_1303977_baseball">6b504f3dc3f1aa105402371d050131ff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Baseball">6b504f3dc3f1aa105402371d050131ff</sys_scope>
+        <sys_update_name>sp_portal_75a5f54dc34903505402371d0501317d</sys_update_name>
+        <sys_updated_by>rmedved84@gmail.com</sys_updated_by>
+        <sys_updated_on>2026-05-22 17:23:19</sys_updated_on>
+        <theme/>
+        <title>Scoreboard</title>
+        <ts_index_group/>
+        <url_suffix>scoreboard</url_suffix>
+    </sp_portal>
+    <sys_translated_text action="delete_multiple" query="documentkey=75a5f54dc34903505402371d0501317d"/>
+</record_update>

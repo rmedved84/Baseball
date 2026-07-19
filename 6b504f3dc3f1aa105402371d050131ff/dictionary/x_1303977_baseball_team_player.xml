@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="75a20331c335aa105402371d050131f2" label="Team Player" max_length="40" name="x_1303977_baseball_team_player" type="collection">
+        <element label="Season Team" max_length="32" name="season_team" reference="x_1303977_baseball_season_team" type="reference"/>
+        <element label="Team" max_length="32" name="team" reference="x_1303977_baseball_team" type="reference"/>
+        <element label="Player" max_length="32" name="player" reference="x_1303977_baseball_player" type="reference"/>
+        <element label="Season" max_length="32" name="season" reference="x_1303977_baseball_season" type="reference"/>
+        <index name="index">
+            <element name="player"/>
+        </index>
+        <index name="index2">
+            <element name="season"/>
+        </index>
+        <index name="index3">
+            <element name="season_team"/>
+        </index>
+        <index name="index4">
+            <element name="team"/>
+        </index>
+    </element>
+</database>

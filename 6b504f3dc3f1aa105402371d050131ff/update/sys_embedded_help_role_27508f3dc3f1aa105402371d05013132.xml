@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_1303977_baseball.admin" name="x_1303977_baseball.admin">eb508f3dc3f1aa105402371d0501312e</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>rmedved84@gmail.com</sys_created_by>
+        <sys_created_on>2025-05-29 21:09:42</sys_created_on>
+        <sys_id>27508f3dc3f1aa105402371d05013132</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>eb508f3dc3f1aa105402371d0501312e</sys_name>
+        <sys_package display_value="Baseball" source="x_1303977_baseball">6b504f3dc3f1aa105402371d050131ff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Baseball">6b504f3dc3f1aa105402371d050131ff</sys_scope>
+        <sys_update_name>sys_embedded_help_role_27508f3dc3f1aa105402371d05013132</sys_update_name>
+        <sys_updated_by>rmedved84@gmail.com</sys_updated_by>
+        <sys_updated_on>2025-05-29 21:09:42</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

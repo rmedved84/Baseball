@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_instance">
+    <sp_instance action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <class_name/>
+        <color>default</color>
+        <css/>
+        <glyph/>
+        <id/>
+        <order>1</order>
+        <roles/>
+        <short_description/>
+        <size>md</size>
+        <sp_column display_value="1">9995754dc34903505402371d050131b0</sp_column>
+        <sp_widget display_value="Scoreboard">2225f90dc34903505402371d0501318d</sp_widget>
+        <sys_class_name>sp_instance</sys_class_name>
+        <sys_created_by>rmedved84@gmail.com</sys_created_by>
+        <sys_created_on>2026-05-22 17:22:45</sys_created_on>
+        <sys_id>6995314dc34903505402371d050131a7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Baseball" source="x_1303977_baseball">6b504f3dc3f1aa105402371d050131ff</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Baseball">6b504f3dc3f1aa105402371d050131ff</sys_scope>
+        <sys_update_name>sp_instance_6995314dc34903505402371d050131a7</sys_update_name>
+        <sys_updated_by>rmedved84@gmail.com</sys_updated_by>
+        <sys_updated_on>2026-05-22 17:22:45</sys_updated_on>
+        <title/>
+        <url/>
+        <widget_parameters/>
+    </sp_instance>
+    <sys_translated_text action="delete_multiple" query="documentkey=6995314dc34903505402371d050131a7"/>
+</record_update>

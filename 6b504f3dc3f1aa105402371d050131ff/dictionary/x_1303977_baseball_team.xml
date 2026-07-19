@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="86b14fbdc3f1aa105402371d050131a3" label="Team" max_length="40" name="x_1303977_baseball_team" type="collection">
+        <element label="Season" max_length="32" name="season" reference="x_1303977_baseball_season" type="reference"/>
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <index name="index">
+            <element name="season"/>
+        </index>
+    </element>
+</database>

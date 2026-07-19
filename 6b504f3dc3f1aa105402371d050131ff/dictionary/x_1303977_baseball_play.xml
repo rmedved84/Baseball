@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1b2143bdc3f1aa105402371d0501319d" label="Play" max_length="40" name="x_1303977_baseball_play" type="collection">
+        <element label="Inning" max_length="32" name="inning" reference="x_1303977_baseball_game" type="reference"/>
+        <index name="index">
+            <element name="inning"/>
+        </index>
+    </element>
+</database>
