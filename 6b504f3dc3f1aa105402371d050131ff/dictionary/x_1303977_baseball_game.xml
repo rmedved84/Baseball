@@ -2,7 +2,6 @@
     <element db_object_id="a5b0877dc3f1aa105402371d050131dd" label="Game" max_length="40" name="x_1303977_baseball_game" type="collection">
         <element label="Away Team" max_length="32" name="away_team" reference="x_1303977_baseball_season_team" type="reference"/>
         <element label="Season" max_length="32" name="season" reference="x_1303977_baseball_season" type="reference"/>
-        <element label="Active" max_length="40" name="active" type="boolean"/>
         <element label="Location" max_length="40" name="location" type="string"/>
         <element label="Home Team" max_length="32" name="home_team" reference="x_1303977_baseball_season_team" type="reference"/>
         <element label="Date Time" max_length="255" name="date_time" type="glide_date_time"/>
